@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>profat e nyssit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #fff;
+      color: #111;
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 400;
+    }
+    main {
+      width: min(100% - 3rem, 1100px);
+      margin: 5rem auto;
+    }
+    h1, h2 {
+      font-family: "Space Mono", monospace;
+      font-weight: 400;
+      color: #000;
+    }
+    h1 {
+      margin: 0 0 3rem;
+      font-size: clamp(2rem, 5vw, 3rem);
+      letter-spacing: -.06em;
+    }
+    h2 {
+      margin: 0 0 1rem;
+      font-size: 1.1rem;
+    }
+    .sites {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: .65rem;
+      font-size: 1.05rem;
+    }
+    a {
+      color: #111;
+      text-decoration: underline;
+      text-decoration-color: transparent;
+      text-underline-offset: 4px;
+      transition: text-decoration-color .15s ease;
+    }
+    a:hover, a:focus-visible { text-decoration-color: currentColor; }
+    @media (max-width: 600px) {
+      main { margin-top: 3rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>profat e nyssit</h1>
+    <section aria-labelledby="websites-heading">
+      <h2 id="websites-heading">websites</h2>
+      <div class="sites">
+        <a href="profit.html">dorliri</a>
+        <a href="https://graniti.vercel.app/" target="_blank" rel="noopener noreferrer">granit gashi</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
