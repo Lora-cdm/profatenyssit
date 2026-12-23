@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -10,7 +11,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      /* vibrant coquette pink palette */
       --bg: #ed63d8;
       --bg-2: #dd5190;
       --bg-3: #ff83b9;
@@ -26,16 +26,30 @@
       font-family: "Space Grotesk", sans-serif;
       font-weight: 300;
     }
+
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scrollbar-width: thin; scrollbar-color: var(--bg-3) transparent; }
+
+    html {
+      scroll-behavior: smooth;
+      scrollbar-width: thin;
+      scrollbar-color: var(--bg-3) transparent;
+    }
+
     body {
       position: relative;
-      margin: 0; min-height: 100vh; background: var(--bg); color: var(--txt);
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--txt);
       overflow-x: hidden;
     }
-    /* A very soft, scattered shimmer rather than decorative cards or borders. */
+
     body::before {
-      content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none;
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
       opacity: .58;
       background-image:
         radial-gradient(1.5px 1.5px at 8% 17%, #ffffff 98%, transparent),
@@ -46,133 +60,428 @@
         radial-gradient(1px 1px at 86% 61%, #ff58a3 98%, transparent),
         radial-gradient(1.5px 1.5px at 94% 34%, #ffffff 98%, transparent);
     }
-    header, main, footer { position: relative; z-index: 1; }
-    a { color: inherit; text-decoration: none; }
-    p { font-size: 1.05rem; line-height: 1.72; margin: 1rem 0; }
-    h1,h2,h3 { font-family: "Space Mono", monospace; font-weight: 400; color: var(--txt-0); line-height: 1.3; }
-    h1 { font-size: 2rem; margin: 1rem 0 1.5rem; }
-    h2 { font-size: 1.45rem; margin: 2.5rem 0 1rem; }
+
+    header, main, footer {
+      position: relative;
+      z-index: 1;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    p {
+      font-size: 1.05rem;
+      line-height: 1.72;
+      margin: 1rem 0;
+    }
+
+    h1, h2, h3 {
+      font-family: "Space Mono", monospace;
+      font-weight: 400;
+      color: var(--txt-0);
+      line-height: 1.3;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin: 1rem 0 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.45rem;
+      margin: 2.5rem 0 1rem;
+    }
+
     .sub { color: var(--txt-2); }
+
     header {
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 0 5rem; height: 6rem; gap: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 5rem;
+      height: 6rem;
+      gap: 2rem;
     }
-    .brand { font: 400 1.2rem "Space Mono", monospace; color: var(--txt); }
+
+    .brand {
+      font: 400 1.2rem "Space Mono", monospace;
+      color: var(--txt);
+    }
+
     .brand:hover { color: var(--pink); }
-    nav { display: flex; align-items: center; gap: 2.5rem; }
-    nav a { font: 400 1rem "Space Mono", monospace; white-space: nowrap; }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 2.5rem;
+    }
+
+    nav a {
+      font: 400 1rem "Space Mono", monospace;
+      white-space: nowrap;
+    }
+
     nav a:hover { color: var(--pink); }
+
     .nav { position: relative; }
-    .nav .arrow { position: absolute; top: -.02em; transform: rotate(-72deg) scaleY(0); transition: .3s; transform-origin: 50% 53%; }
-    .nav .slash { display: inline-block; transition: .3s; line-height: 0; }
+
+    .nav .arrow {
+      position: absolute;
+      top: -.02em;
+      transform: rotate(-72deg) scaleY(0);
+      transition: .3s;
+      transform-origin: 50% 53%;
+    }
+
+    .nav .slash {
+      display: inline-block;
+      transition: .3s;
+      line-height: 0;
+    }
+
     .nav:hover .arrow { transform: rotate(0) scale(1); }
-    .nav:hover .slash { margin-right: .4ch; transform: scale(.5) rotate(72deg); }
-    main { width: 100%; max-width: 58rem; margin: 0 auto 8rem; padding: 0 2rem; }
-    .intro { display: flex; flex-direction: column; align-items: center; gap: 1.1rem; max-width: 100%; text-align: center; }
-    .portrait { display: block; width: min(22rem, 88vw); height: auto; aspect-ratio: 2 / 3; object-fit: cover; object-position: center 26%; flex: 0 0 auto; }
+
+    .nav:hover .slash {
+      margin-right: .4ch;
+      transform: scale(.5) rotate(72deg);
+    }
+
+    main {
+      width: 100%;
+      max-width: 58rem;
+      margin: 0 auto 8rem;
+      padding: 0 2rem;
+    }
+
+    .intro {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.1rem;
+      max-width: 100%;
+      text-align: center;
+    }
+
+    .portrait {
+      display: block;
+      width: min(22rem, 88vw);
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      object-position: center 26%;
+      flex: 0 0 auto;
+    }
+
     .intro-copy { max-width: 42rem; }
+
     .intro-copy p:first-child { margin-top: 0; }
-    .tiny { font: 400 .85rem "Space Mono", monospace; color: var(--txt-2); }
-    .inline-links { display: flex; gap: 1.5rem; flex-wrap: wrap; margin: 1.2rem 0; }
-    a.external { display: inline-block; font: 400 1rem "Space Mono", monospace; margin: .38rem 0; text-decoration: underline transparent 2px; text-underline-offset: 3px; transition: text-decoration-color .2s, color .2s; }
-    a.external:hover { color: var(--pink); text-decoration-color: var(--pink); }
-    a.external .arrow { display: inline-block; margin-left: .35ch; transition: .2s; color: var(--txt-2); }
-    a.external:hover .arrow { transform: translate(.15em,-.15em); }
-    .link-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: 2rem; }
-    .info-line { font: 400 1rem "Space Mono", monospace; margin: .45rem 0; }
-    .info-line .sub { margin: 0 .25rem; }
-    .bingo-note { font: 400 .9rem "Space Mono", monospace; color: var(--txt-2); margin: .5rem 0 1rem; }
-    .bingo-controls { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: .5rem 0 1rem; }
-    .view-switch { display: flex; gap: 1.2rem; align-items: center; }
-    .plain-button {
-      appearance: none; -webkit-appearance: none; border: 0; border-radius: 0;
-      box-shadow: none; outline-offset: 4px; padding: 0; margin: 0;
-      background: transparent; color: var(--txt-2);
+
+    .tiny {
       font: 400 .85rem "Space Mono", monospace;
-      text-decoration: underline; text-decoration-color: transparent;
-      text-decoration-thickness: 1px; text-underline-offset: 4px;
-      cursor: pointer; transition: color .2s, text-decoration-color .2s;
+      color: var(--txt-2);
     }
-    .plain-button:hover, .plain-button.active {
-      color: var(--pink); text-decoration-color: currentColor;
+
+    .inline-links {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin: 1.2rem 0;
     }
-    .plain-button:focus-visible { outline: 1px dotted var(--pink); }
-    .phrase-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: 2rem; }
-    .phrase { font: 400 1rem "Space Mono", monospace; padding: .65rem 0; border-bottom: 1px solid var(--bg-3); }
-    .bingo { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); column-gap: 1.4rem; }
-    [hidden] { display: none !important; }
-    .tile {
-      min-height: 4.2rem; padding: .8rem .1rem; background: transparent; color: var(--txt);
-      border: 0; border-bottom: 1px solid var(--bg-3); text-align: left;
-      font: 400 .88rem "Space Mono", monospace; cursor: pointer; transition: color .15s, border-color .15s;
+
+    a.external {
+      display: inline-block;
+      font: 400 1rem "Space Mono", monospace;
+      margin: .38rem 0;
+      text-decoration: underline transparent 2px;
+      text-underline-offset: 3px;
+      transition: text-decoration-color .2s, color .2s;
     }
-    .tile:hover { color: var(--pink); border-color: var(--pink); }
-    .tile.marked { color: var(--pink); border-color: var(--pink); }
-    .tile.free { color: var(--txt-2); cursor: default; }
-    #bingoResult { min-height: 1.5rem; margin-top: .8rem; color: var(--pink); font: 400 .85rem "Space Mono", monospace; }
-    .study-heading {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 2rem; position: relative; margin: 2.5rem 0 1rem;
+
+    a.external:hover {
+      color: var(--pink);
+      text-decoration-color: var(--pink);
     }
-    .study-heading h2 { margin: 0; }
-    .door-link {
-      position: relative; display: inline-block; flex: 0 0 auto;
-      font: 400 .9rem "Space Mono", monospace; color: var(--txt-2);
-      text-decoration: underline transparent 1px; text-underline-offset: 4px;
+
+    a.external .arrow {
+      display: inline-block;
+      margin-left: .35ch;
+      transition: .2s;
+      color: var(--txt-2);
+    }
+
+    a.external:hover .arrow {
+      transform: translate(.15em,-.15em);
+    }
+
+    .link-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      column-gap: 2rem;
+    }
+
+    .info-line {
+      font: 400 1rem "Space Mono", monospace;
+      margin: .45rem 0;
+    }
+
+    .info-line .sub { margin: 0 .25rem; }
+
+    .bingo-note {
+      font: 400 .9rem "Space Mono", monospace;
+      color: var(--txt-2);
+      margin: .5rem 0 1rem;
+    }
+
+    .bingo-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin: .5rem 0 1rem;
+    }
+
+    .view-switch {
+      display: flex;
+      gap: 1.2rem;
+      align-items: center;
+    }
+
+    .plain-button {
+      appearance: none;
+      -webkit-appearance: none;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+      outline-offset: 4px;
+      padding: 0;
+      margin: 0;
+      background: transparent;
+      color: var(--txt-2);
+      font: 400 .85rem "Space Mono", monospace;
+      text-decoration: underline;
+      text-decoration-color: transparent;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+      cursor: pointer;
       transition: color .2s, text-decoration-color .2s;
     }
-    .door-link:hover, .door-link:focus-visible {
-      color: var(--pink); text-decoration-color: currentColor;
+
+    .plain-button:hover, .plain-button.active {
+      color: var(--pink);
+      text-decoration-color: currentColor;
     }
+
+    .plain-button:focus-visible {
+      outline: 1px dotted var(--pink);
+    }
+
+    .phrase-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      column-gap: 2rem;
+    }
+
+    .phrase {
+      font: 400 1rem "Space Mono", monospace;
+      padding: .65rem 0;
+      border-bottom: 1px solid var(--bg-3);
+    }
+
+    .bingo {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0,1fr));
+      column-gap: 1.4rem;
+    }
+
+    [hidden] { display: none !important; }
+
+    .tile {
+      min-height: 4.2rem;
+      padding: .8rem .1rem;
+      background: transparent;
+      color: var(--txt);
+      border: 0;
+      border-bottom: 1px solid var(--bg-3);
+      text-align: left;
+      font: 400 .88rem "Space Mono", monospace;
+      cursor: pointer;
+      transition: color .15s, border-color .15s;
+    }
+
+    .tile:hover {
+      color: var(--pink);
+      border-color: var(--pink);
+    }
+
+    .tile.marked {
+      color: var(--pink);
+      border-color: var(--pink);
+    }
+
+    .tile.free {
+      color: var(--txt-2);
+      cursor: default;
+    }
+
+    #bingoResult {
+      min-height: 1.5rem;
+      margin-top: .8rem;
+      color: var(--pink);
+      font: 400 .85rem "Space Mono", monospace;
+    }
+
+    /* STUDY SESSION */
+    .study-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      position: relative;
+      margin: 2.5rem 0 1rem;
+    }
+
+    .study-heading h2 { margin: 0; }
+
+    /* Enlarged and vertically centered without changing its position */
+    .door-link {
+      position: relative;
+      display: inline-block;
+      flex: 0 0 auto;
+      font: 400 1.2rem "Space Mono", monospace;
+      color: var(--txt-2);
+      text-decoration: underline transparent 1px;
+      text-underline-offset: 5px;
+      transition: color .2s, text-decoration-color .2s;
+    }
+
+    .door-link:hover, .door-link:focus-visible {
+      color: var(--pink);
+      text-decoration-color: currentColor;
+    }
+
     .door-preview {
-      position: absolute; z-index: 5; width: 10.5rem; aspect-ratio: 3 / 4;
-      object-fit: cover; left: calc(100% + 1.2rem); top: 50%;
-      opacity: 0; visibility: hidden; pointer-events: none;
+      position: absolute;
+      z-index: 5;
+      width: 10.5rem;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      left: calc(100% + 1.2rem);
+      top: 50%;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
       transform: translate(8px, -50%);
       transition: opacity .2s, transform .2s, visibility .2s;
     }
-    .door-link:hover .door-preview, .door-link:focus-visible .door-preview,
-    .door-link:active .door-preview, .door-link.preview-open .door-preview {
-      opacity: 1; visibility: visible; transform: translate(0, -50%);
+
+    .door-link:hover .door-preview,
+    .door-link:focus-visible .door-preview,
+    .door-link:active .door-preview,
+    .door-link.preview-open .door-preview {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(0, -50%);
     }
+
     .study-links { margin-top: .7rem; }
+
     .chess-line { margin: .5rem 0; }
-    footer { max-width: 58rem; padding: 0 2rem 3rem; margin: 0 auto; color: var(--txt-2); font: 400 .8rem "Space Mono", monospace; }
+
+    footer {
+      max-width: 58rem;
+      padding: 0 2rem 3rem;
+      margin: 0 auto;
+      color: var(--txt-2);
+      font: 400 .8rem "Space Mono", monospace;
+    }
+
     @media (max-width: 900px) {
       header { padding: 0 2rem; }
       nav { gap: 1.3rem; }
       main { max-width: 54rem; }
     }
+
     @media (max-width: 650px) {
-      header { height: auto; min-height: 5rem; padding: 1rem 1.3rem; flex-wrap: wrap; gap: .8rem; }
-      nav { width: 100%; justify-content: space-between; gap: .5rem; }
+      header {
+        height: auto;
+        min-height: 5rem;
+        padding: 1rem 1.3rem;
+        flex-wrap: wrap;
+        gap: .8rem;
+      }
+
+      nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: .5rem;
+      }
+
       nav a { font-size: .82rem; }
-      main { padding: 0 1.3rem; margin-bottom: 5rem; }
+
+      main {
+        padding: 0 1.3rem;
+        margin-bottom: 5rem;
+      }
+
       .intro { gap: 1rem; }
+
       .portrait { width: min(20rem, 84vw); }
-      .study-heading { align-items: flex-start; }
-      .door-preview { left: auto; right: 0; top: calc(100% + .8rem); width: 8rem; transform: translateY(8px); }
-      .door-link:hover .door-preview, .door-link:focus-visible .door-preview, .door-link:active .door-preview { transform: translateY(0); }
-      .link-list, .phrase-list { grid-template-columns: 1fr; }
-      .bingo { grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: 1rem; }
+
+      .study-heading {
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .door-link { font-size: 1.05rem; }
+
+      .door-preview {
+        left: auto;
+        right: 0;
+        top: calc(100% + .8rem);
+        width: 8rem;
+        transform: translateY(8px);
+      }
+
+      .door-link:hover .door-preview,
+      .door-link:focus-visible .door-preview,
+      .door-link:active .door-preview {
+        transform: translateY(0);
+      }
+
+      .link-list, .phrase-list {
+        grid-template-columns: 1fr;
+      }
+
+      .bingo {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+        column-gap: 1rem;
+      }
+
       .tile { min-height: 3.4rem; }
+
       footer { padding: 0 1.3rem 2rem; }
     }
   </style>
 </head>
+
 <body>
 
   <main id="top">
     <section id="about">
       <h1>about profit Dorlir Ahmeti</h1>
+
       <div class="intro">
         <img class="portrait" src="dorlir-santa.png" alt="Dorlir Ahmeti">
+
         <div class="intro-copy">
           <p>mirsevini profit, i'm dorlir ahmeti. i'm a mathematics teacher and olympiad problem setter from kosovo.</p>
           <p>mathematics, olympiads, and a lot of <span class="sub">profit.</span></p>
           <p>edicioni i dyt i webfaqeve te profave mujore nyss</p>
         </div>
       </div>
+
       <h2>info</h2>
       <p class="info-line">mathematics teacher <span class="sub">/</span> problem setter <span class="sub">/</span> kosovo</p>
       <p class="info-line">imo <span class="sub">/</span> bmo <span class="sub">/</span> jbmo <span class="sub">/</span> egmo</p>
@@ -181,10 +490,12 @@
     <section id="study">
       <div class="study-heading">
         <h2>study session</h2>
+
         <a class="door-link" href="profitdoor.html">knock knock
           <img class="door-preview" src="https://images.unsplash.com/photo-1705799016474-99e3cc454351?fm=jpg&amp;q=60&amp;w=3000&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" alt="A door">
         </a>
       </div>
+
       <div class="study-links">
         <a class="external" href="https://www.mathproblems-ks.org/?page_id=8" target="_blank" rel="noopener">math problems ks <span class="arrow">/&gt;</span></a><br>
         <a class="external" href="https://artofproblemsolving.com/wiki/index.php/2015_IMO_Problems/Problem_5" target="_blank" rel="noopener">2015 imo problem 5 <span class="arrow">/&gt;</span></a><br>
@@ -193,29 +504,34 @@
       </div>
     </section>
 
-<section id="chess">
-  <h2>beat dorliri at chess and sudoku</h2>
-  <p class="chess-line">think you can win?</p>
-  <a class="external" href="https://www.chess.com/member/dorliri" target="_blank" rel="noopener">challenge dorliri on chess.com <span class="arrow">/&gt;</span></a><br>
-  <a class="external" href="https://www.youtube.com/watch?v=HkosD24y1wU&t=61s" target="_blank" rel="noopener">look at profit sudoku <span class="arrow">/&gt;</span></a>
-  <p>That was impressive solve from start to finish, and enjoyed that a lot. I recently made my first Fillomino puzzle, and I was thinking lets do another one but I also wanted to do a Sudoku puzzle too, and then I said what if I do both at the same time, and after playing around for hours I managed to come up with this puzzle. It was definitely hard to make it but I was happy I pulled it off. I am really glad you loved it as well and you hit the most important steps as I planned. Thank you again for doing one of my puzzle it was pleasure, take care.</p>
-  <p>- nga profit dorlir ahmeti.</p>
-</section>
+    <section id="chess">
+      <h2>beat dorliri at chess and sudoku</h2>
+      <p class="chess-line">think you can win?</p>
+      <a class="external" href="https://www.chess.com/member/dorliri" target="_blank" rel="noopener">challenge dorliri on chess.com <span class="arrow">/&gt;</span></a><br>
+      <a class="external" href="https://www.youtube.com/watch?v=HkosD24y1wU&amp;t=61s" target="_blank" rel="noopener">look at profit sudoku <span class="arrow">/&gt;</span></a>
 
-<section id="pllaka">
-  <h2>a doni pllaka?</h2>
-  <a class="external" href="https://www.dorliri.com/" target="_blank" rel="noopener">dorliri.com <span class="arrow">/&gt;</span></a>
-</section>
+      <p>That was impressive solve from start to finish, and enjoyed that a lot. I recently made my first Fillomino puzzle, and I was thinking lets do another one but I also wanted to do a Sudoku puzzle too, and then I said what if I do both at the same time, and after playing around for hours I managed to come up with this puzzle. It was definitely hard to make it but I was happy I pulled it off. I am really glad you loved it as well and you hit the most important steps as I planned. Thank you again for doing one of my puzzle it was pleasure, take care.</p>
+
+      <p>- nga profit dorlir ahmeti.</p>
+    </section>
+
+    <section id="pllaka">
+      <h2>a doni pllaka?</h2>
+      <a class="external" href="https://www.dorliri.com/" target="_blank" rel="noopener">dorliri.com <span class="arrow">/&gt;</span></a>
+    </section>
 
     <section id="bingo">
       <h2>famous words of dorliri</h2>
+
       <div class="bingo-controls">
         <div class="view-switch" role="group" aria-label="Famous words view">
           <button class="plain-button active" id="listViewBtn" type="button" aria-pressed="true">list</button>
           <button class="plain-button" id="bingoViewBtn" type="button" aria-pressed="false">bingo</button>
         </div>
+
         <button class="plain-button" id="newCard" type="button" hidden>new card</button>
       </div>
+
       <div class="phrase-list" id="phraseList">
         <div class="phrase">profit</div>
         <div class="phrase">ti djal</div>
@@ -227,59 +543,58 @@
         <div class="phrase">dhezi dritat</div>
         <div class="phrase">qysh spe din be profit</div>
       </div>
+
       <div class="bingo" id="bingoGrid" aria-label="Dorliri bingo" hidden></div>
       <div id="bingoResult" aria-live="polite"></div>
     </section>
 
     <section id="links">
       <h2>links</h2>
+
       <div class="link-list">
         <a class="external" href="https://www.facebook.com/dorliri.ahmeti/photos/10206401393019417/" target="_blank" rel="noopener">facebook <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.egmo.org/people/person1897/" target="_blank" rel="noopener">egmo profile <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.youtube.com/@dorlirahmeti7576" target="_blank" rel="noopener">youtube <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.albinfo.ch/detyra-e-kosovarit-dorlir-ahmeti-ne-olimpiaden-ballkanike-te-matematikes/" target="_blank" rel="noopener">albinfo <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.mathproblems-ks.org/?page_id=8" target="_blank" rel="noopener">mathproblems ks <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.facebook.com/te.matematikes/posts/kurse-t%C3%AB-matematikës-prof-dorlir-ahmetiofroj-kurse-t%C3%AB-matematikës-individuale-dh/113628247929643/" target="_blank" rel="noopener">math courses <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.instagram.com/dorliriahmeti/" target="_blank" rel="noopener">instagram <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://gjilan.rks-gov.net/news/gjilanasit-dorlir-ahmeti-i-pranohet-detyra-ne-olimpiaden-boterore-te-matemoatikes-ne-brazil/" target="_blank" rel="noopener">gjilan municipality <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://kms-ks.org/wp-content/uploads/2023/09/MathProblems-2.pdf" target="_blank" rel="noopener">mathproblems pdf <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://kms-ks.org/nxenesja-era-syla-fiton-medalje-te-argjendte-ne-olimpiaden-matematike-evropiane-per-vajza-egmo-2021/" target="_blank" rel="noopener">kms / egmo 2021 <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://ekonomiaonline.com/gjilanasit-i-pranohet-detyra-ne-olimpiaden-boterore-te-matematikes/" target="_blank" rel="noopener">ekonomia online <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://telegrafi.com/en/dorlir-math-task-that-tested-577-students-from-all-over-the-world-video/" target="_blank" rel="noopener">telegrafi <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://artofproblemsolving.com/wiki/index.php/2015_IMO_Problems/Problem_5" target="_blank" rel="noopener">2015 imo problem 5 <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://artofproblemsolving.com/community/c6t243f6h3598763_ac24adbc_inequality" target="_blank" rel="noopener">inequality discussion <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.egmo.org/countries/country73/" target="_blank" rel="noopener">egmo countries <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.imo-register.org.uk/golden-microphone.html" target="_blank" rel="noopener">imo golden microphone <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.imo-official.org/results/team/country/KSV/" target="_blank" rel="noopener">kosovo at imo <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.facebook.com/dorliri.ahmeti/photos/10206401393019417/" target="_blank" rel="noopener">facebook photo <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.facebook.com/story.php/?story_fbid=980897587793323&amp;id=100076192712766" target="_blank" rel="noopener">facebook post <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://kumti.com/historike-ekipi-shqiptar-propozon-detyren-e-5-te-garave-nderkombetare-te-matematikes-2/" target="_blank" rel="noopener">kumti <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.facebook.com/te.matematikes/posts/kurse-te-matematikes-prof-dorlir-ahmetiofroj-kurse-te-matematikes-individuale-dh/113624994596635/" target="_blank" rel="noopener">math courses 2 <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://kryelajmi.com/matematikanit-te-ri-shqiptar-dorlir-ahmeti-pranohet-nje-detyre-ne-testin-e-olimpiades-boterore-te-matematikes-imo-2017-ne-brazil/" target="_blank" rel="noopener">kryelajmi <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://artofproblemsolving.com/wiki/index.php/2017_IMO" target="_blank" rel="noopener">2017 imo <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.facebook.com/newyorkscienceschool/posts/-direkt-nga-m%C3%ABsimet-q%C3%AB-po-zhvillohen-tani-n%C3%AB-nyssnx%C3%ABn%C3%ABsit-e-klas%C3%ABs-vii-t%C3%AB-udh%C3%ABhe/316028961191653/" target="_blank" rel="noopener">new york science school <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.findglocal.com/XK/Pristina/105395402086261/Kurse-te-matematikes" target="_blank" rel="noopener">findglocal <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.facebook.com/hazirilutfi/posts/gjilanasit-dorlir-ahmeti-i-%C3%ABsht%C3%AB-pranuar-p%C3%ABrs%C3%ABri-nj%C3%AB-detyr%C3%AB-e-p%C3%ABrpiluar-nga-ai-n/1785748068132251/" target="_blank" rel="noopener">haziri lutfi post <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://artofproblemsolving.com/community/c875179" target="_blank" rel="noopener">aops profile <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.facebook.com/xyzshqip/posts/kongurenca-e-numrave-aritmetika-modulare/210510905780790/" target="_blank" rel="noopener">modular arithmetic <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.facebook.com/www.gjilani.im/posts/gjilanasit-dorlir-ahmeti-i-pranohet-detyra-n%C3%AB-olimpiad%C3%ABn-bot%C3%ABrore-t%C3%AB-matematik%C3%ABs/1603916089632923/" target="_blank" rel="noopener">gjilani im <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://artofproblemsolving.com/community/c6t1557562f6_dorlir_ahmeti" target="_blank" rel="noopener">aops profile discussion <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://artofproblemsolving.com/downloads/printable_post_collections/1069790.pdf" target="_blank" rel="noopener">aops printable collection <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.albinfo.ch/de/kosova-shkelqen-ne-emo-2026-ajan-hajrullahu-fiton-medaljen-e-bronzte-ne-lituani/" target="_blank" rel="noopener">albinfo emo 2026 <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://artofproblemsolving.com/community/c869017_2019_balkan_mo" target="_blank" rel="noopener">2019 balkan mo <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.schoolandcollegelistings.com/XK/Pristina/105395402086261/Kurse-te-matematikes" target="_blank" rel="noopener">school listings <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.facebook.com/xyzshqip/posts/dorlir-ahmeti-flet-ne-ktv-per-suksesin-e-tij-dhe-per-detyren-e-tij/506948419470369/" target="_blank" rel="noopener">xyzshqip interview <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://artofproblemsolving.com/community/c914498_2018_balkan_mo_shortlist" target="_blank" rel="noopener">2018 balkan mo shortlist <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://artofproblemsolving.com/community/c472784_2017_junior_balkan_mo" target="_blank" rel="noopener">2017 junior balkan mo <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://artofproblemsolving.com/downloads/printable_post_collections/1292504" target="_blank" rel="noopener">aops printable 2 <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://artofproblemsolving.com/wiki/index.php/2015_IMO" target="_blank" rel="noopener">2015 imo <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://artofproblemsolving.com/downloads/printable_post_collections/914510.pdf" target="_blank" rel="noopener">aops printable 3 <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://artofproblemsolving.com/community/u966675h3175567p32770450" target="_blank" rel="noopener">aops forum post <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://artofproblemsolving.com/downloads/printable_post_collections/3076057.pdf" target="_blank" rel="noopener">aops printable 4 <span class="arrow">/&gt;</span></a>
-<a class="external" href="https://www.facebook.com/100076192712766/posts/shoqata-e-matematikan%C3%ABs-s%C3%AB-kosov%C3%ABs-me-k%C3%ABnaq%C3%ABsi-njofton-se-problemi-1-dhe-proble/980897587793323/" target="_blank" rel="noopener">kosovo math association post <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.egmo.org/people/person1897/" target="_blank" rel="noopener">egmo profile <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.youtube.com/@dorlirahmeti7576" target="_blank" rel="noopener">youtube <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.albinfo.ch/detyra-e-kosovarit-dorlir-ahmeti-ne-olimpiaden-ballkanike-te-matematikes/" target="_blank" rel="noopener">albinfo <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.mathproblems-ks.org/?page_id=8" target="_blank" rel="noopener">mathproblems ks <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.facebook.com/te.matematikes/posts/kurse-t%C3%AB-matematikës-prof-dorlir-ahmetiofroj-kurse-t%C3%AB-matematikës-individuale-dh/113628247929643/" target="_blank" rel="noopener">math courses <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.instagram.com/dorliriahmeti/" target="_blank" rel="noopener">instagram <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://gjilan.rks-gov.net/news/gjilanasit-dorlir-ahmeti-i-pranohet-detyra-ne-olimpiaden-boterore-te-matemoatikes-ne-brazil/" target="_blank" rel="noopener">gjilan municipality <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://kms-ks.org/wp-content/uploads/2023/09/MathProblems-2.pdf" target="_blank" rel="noopener">mathproblems pdf <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://kms-ks.org/nxenesja-era-syla-fiton-medalje-te-argjendte-ne-olimpiaden-matematike-evropiane-per-vajza-egmo-2021/" target="_blank" rel="noopener">kms / egmo 2021 <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://ekonomiaonline.com/gjilanasit-i-pranohet-detyra-ne-olimpiaden-boterore-te-matematikes/" target="_blank" rel="noopener">ekonomia online <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://telegrafi.com/en/dorlir-math-task-that-tested-577-students-from-all-over-the-world-video/" target="_blank" rel="noopener">telegrafi <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://artofproblemsolving.com/wiki/index.php/2015_IMO_Problems/Problem_5" target="_blank" rel="noopener">2015 imo problem 5 <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://artofproblemsolving.com/community/c6t243f6h3598763_ac24adbc_inequality" target="_blank" rel="noopener">inequality discussion <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.egmo.org/countries/country73/" target="_blank" rel="noopener">egmo countries <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.imo-register.org.uk/golden-microphone.html" target="_blank" rel="noopener">imo golden microphone <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.imo-official.org/results/team/country/KSV/" target="_blank" rel="noopener">kosovo at imo <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.facebook.com/dorliri.ahmeti/photos/10206401393019417/" target="_blank" rel="noopener">facebook photo <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.facebook.com/story.php/?story_fbid=980897587793323&amp;id=100076192712766" target="_blank" rel="noopener">facebook post <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://kumti.com/historike-ekipi-shqiptar-propozon-detyren-e-5-te-garave-nderkombetare-te-matematikes-2/" target="_blank" rel="noopener">kumti <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.facebook.com/te.matematikes/posts/kurse-te-matematikes-prof-dorlir-ahmetiofroj-kurse-te-matematikes-individuale-dh/113624994596635/" target="_blank" rel="noopener">math courses 2 <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://kryelajmi.com/matematikanit-te-ri-shqiptar-dorlir-ahmeti-pranohet-nje-detyre-ne-testin-e-olimpiades-boterore-te-matematikes-imo-2017-ne-brazil/" target="_blank" rel="noopener">kryelajmi <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://artofproblemsolving.com/community/c875179" target="_blank" rel="noopener">aops profile <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.facebook.com/xyzshqip/posts/kongurenca-e-numrave-aritmetika-modulare/210510905780790/" target="_blank" rel="noopener">modular arithmetic <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.facebook.com/www.gjilani.im/posts/gjilanasit-dorlir-ahmeti-i-pranohet-detyra-n%C3%AB-olimpiad%C3%ABn-boterore-te-matematikes/1603916089632923/" target="_blank" rel="noopener">gjilani im <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://artofproblemsolving.com/community/c6t1557562f6_dorlir_ahmeti" target="_blank" rel="noopener">aops profile discussion <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://artofproblemsolving.com/downloads/printable_post_collections/1069790.pdf" target="_blank" rel="noopener">aops printable collection <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.albinfo.ch/de/kosova-shkelqen-ne-emo-2026-ajan-hajrullahu-fiton-medaljen-e-bronzte-ne-lituani/" target="_blank" rel="noopener">albinfo emo 2026 <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://artofproblemsolving.com/community/c869017_2019_balkan_mo" target="_blank" rel="noopener">2019 balkan mo <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.schoolandcollegelistings.com/XK/Pristina/105395402086261/Kurse-te-matematikes" target="_blank" rel="noopener">school listings <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.facebook.com/xyzshqip/posts/dorlir-ahmeti-flet-ne-ktv-per-suksesin-e-tij-dhe-per-detyren-e-tij/506948419470369/" target="_blank" rel="noopener">xyzshqip interview <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://artofproblemsolving.com/community/c914498_2018_balkan_mo_shortlist" target="_blank" rel="noopener">2018 balkan mo shortlist <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://artofproblemsolving.com/community/c472784_2017_junior_balkan_mo" target="_blank" rel="noopener">2017 junior balkan mo <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://artofproblemsolving.com/downloads/printable_post_collections/1292504" target="_blank" rel="noopener">aops printable 2 <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://artofproblemsolving.com/wiki/index.php/2015_IMO" target="_blank" rel="noopener">2015 imo <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://artofproblemsolving.com/downloads/printable_post_collections/914510.pdf" target="_blank" rel="noopener">aops printable 3 <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://artofproblemsolving.com/community/u966675h3175567p32770450" target="_blank" rel="noopener">aops forum post <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://artofproblemsolving.com/downloads/printable_post_collections/3076057.pdf" target="_blank" rel="noopener">aops printable 4 <span class="arrow">/&gt;</span></a>
+        <a class="external" href="https://www.facebook.com/100076192712766/posts/shoqata-e-matematikan%C3%ABs-s%C3%AB-kosov%C3%ABs-me-k%C3%ABnaq%C3%ABsi-njofton-se-problemi-1-dhe-proble/980897587793323/" target="_blank" rel="noopener">kosovo math association post <span class="arrow">/&gt;</span></a>
       </div>
     </section>
   </main>
+
   <footer>dorliri / unofficial</footer>
 
   <script>
@@ -291,15 +606,17 @@
       "cka je tu bo",
       "a e kryte profit",
       "spo keni qa me bo profit a",
-      "dhezi dritat", 
+      "dhezi dritat",
       "qysh spe din be profit"
     ];
+
     const grid = document.getElementById("bingoGrid");
     const result = document.getElementById("bingoResult");
     const phraseList = document.getElementById("phraseList");
     const listViewBtn = document.getElementById("listViewBtn");
     const bingoViewBtn = document.getElementById("bingoViewBtn");
     const newCardBtn = document.getElementById("newCard");
+
     let marked = new Set();
 
     function setView(view) {
@@ -308,24 +625,30 @@
       grid.hidden = !showBingo;
       newCardBtn.hidden = !showBingo;
       result.textContent = "";
+
       listViewBtn.classList.toggle("active", !showBingo);
       bingoViewBtn.classList.toggle("active", showBingo);
+
       listViewBtn.setAttribute("aria-pressed", String(!showBingo));
       bingoViewBtn.setAttribute("aria-pressed", String(showBingo));
     }
 
     function shuffled(items) {
       const values = [...items];
+
       for (let i = values.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [values[i], values[j]] = [values[j], values[i]];
       }
+
       return values;
     }
 
     function makeCard() {
       marked = new Set([5]);
+
       const values = shuffled([...phrases, ...phrases, ...phrases]).slice(0, 15);
+
       grid.innerHTML = "";
       let index = 0;
 
@@ -333,6 +656,7 @@
         const button = document.createElement("button");
         button.type = "button";
         button.className = "tile";
+
         if (i === 5) {
           button.textContent = "dhezi dritat";
           button.classList.add("free", "marked");
@@ -340,6 +664,7 @@
         } else {
           button.textContent = values[index++];
           button.setAttribute("aria-pressed", "false");
+
           button.addEventListener("click", () => {
             if (marked.has(i)) {
               marked.delete(i);
@@ -350,11 +675,14 @@
               button.classList.add("marked");
               button.setAttribute("aria-pressed", "true");
             }
+
             updateResult();
           });
         }
+
         grid.appendChild(button);
       }
+
       updateResult();
     }
 
@@ -364,11 +692,14 @@
         [0,4,8,12], [1,5,9,13], [2,6,10,14], [3,7,11,15],
         [0,5,10,15], [3,6,9,12]
       ];
+
       const wins = lines.some(line => line.every(i => marked.has(i)));
+
       result.textContent = wins ? "bingo. profit." : "";
     }
 
     const doorLink = document.querySelector(".door-link");
+
     if (window.matchMedia("(hover: none)").matches) {
       doorLink.addEventListener("click", event => {
         if (!doorLink.classList.contains("preview-open")) {
@@ -381,8 +712,10 @@
     listViewBtn.addEventListener("click", () => setView("list"));
     bingoViewBtn.addEventListener("click", () => setView("bingo"));
     newCardBtn.addEventListener("click", makeCard);
+
     makeCard();
     setView("list");
   </script>
+
 </body>
 </html>
